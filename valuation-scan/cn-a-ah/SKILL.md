@@ -1,9 +1,11 @@
 ---
 name: valuation-scan-cn-a-ah
-description: Apply the A-share or A/H valuation-pressure contract for one verified non-financial issuer. Use after valuation-scan routing; verified A/H issuers require both A-price and H-price views.
+description: Deprecated legacy skill. Apply the A-share or A/H valuation-pressure contract for one verified non-financial issuer. Use after valuation-scan routing; verified A/H issuers require both A-price and H-price views.
 ---
 
 # A-share and A/H Valuation Scan: Public Contract
+
+> **Deprecated · 2026-12-12.** This legacy copy is retained for existing installations. Development has moved to [valuation-scan-runtime](https://github.com/archerswufeopenclaw-oss/valuation-scan-runtime) (private, access required).
 
 ## Purpose
 

@@ -1,15 +1,18 @@
 # Codex Skills Build
 
-本仓库维护六个可独立安装的 skill 入口。可安装的 skill 文件不包含私有数据服务、凭据或真实研究资料；仓库另保留明确标记的历史重建资料。
+本仓库维护三个 skill 入口，另保留三个已弃用的估值入口。可安装的 skill 文件不包含私有数据服务、凭据或真实研究资料；仓库另保留明确标记的历史重建资料。
 
 | Skill | 源目录 | 用途与依赖 |
 | --- | --- | --- |
 | markdown-article | [skills/markdown-article](skills/markdown-article/README.md) | 按作者的 `**...**` 指令研究、修订文章；格式脚本仅依赖 Python 标准库 |
 | markdown-docx | [skills/markdown-docx](skills/markdown-docx/README.md) | Markdown 转 DOCX；需要 Windows、Pandoc、Microsoft Word 和 Windows PowerShell |
-| valuation-scan-public-router | `valuation-scan/router` | 证券识别和市场路由；启动器需要 Python 3.11+ 及已配置的私有执行器 |
-| valuation-scan-us | `valuation-scan/us` | 已核实美股标的的估值压力卡片契约 |
-| valuation-scan-cn-a-ah | `valuation-scan/cn-a-ah` | 非金融 A 股及 A/H 公司的估值压力契约；A/H 必须展示两套价格 |
+| valuation-scan-public-router | `valuation-scan/router` | **已弃用** · 证券识别和市场路由；启动器需要 Python 3.11+ 及已配置的私有执行器 |
+| valuation-scan-us | `valuation-scan/us` | **已弃用** · 已核实美股标的的估值压力卡片契约 |
+| valuation-scan-cn-a-ah | `valuation-scan/cn-a-ah` | **已弃用** · 非金融 A 股及 A/H 公司的估值压力契约；A/H 必须展示两套价格 |
 | dsh | [skills/dsh/SKILL.md](skills/dsh/SKILL.md) | 通过本机官方 DeepSeek Harness CLI 执行任务；需单独安装、配置 DSH，Windows 示例使用 PowerShell 7 |
+
+> **valuation-scan 已迁移**（2026-12-12）
+> 新版技能和运行器在私有仓库 [valuation-scan-runtime](https://github.com/archerswufeopenclaw-oss/valuation-scan-runtime) 维护，访问需授权。旧版保留在[原目录](valuation-scan/README.md)，供已有安装查阅。
 
 `technical-entry-scan` 已退役，不再作为仓库发布入口；历史实现保留在 Git 历史中。
 
@@ -41,7 +44,7 @@ foreach ($package in $packages) {
 }
 ```
 
-三个估值 skill 的安装及执行器配置见 [valuation-scan/README.md](valuation-scan/README.md)。只安装公共 skill 不代表已经获得数据服务。
+旧版估值技能的[安装与配置说明](valuation-scan/README.md)仅供已有用户参考。
 
 ## 本地验证
 

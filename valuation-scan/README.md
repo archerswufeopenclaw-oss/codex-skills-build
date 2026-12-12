@@ -1,4 +1,9 @@
-# Valuation Scan: Public Contract
+# Valuation Scan (Deprecated)
+
+> **已弃用 · 2026-12-12**
+> 新版技能、启动器与运行器已迁移至 [valuation-scan-runtime](https://github.com/archerswufeopenclaw-oss/valuation-scan-runtime)（私有仓库，访问需授权）。本目录停止维护，旧文件和路径保留。以下说明仅适用于旧版。
+
+> **Deprecated.** Development has moved to the private repository linked above. The legacy files remain available for existing installations. New installations require access to the maintained repository.
 
 This directory is a portable bundle of three Codex skill roots, a terminal-receipt schema, and a provider-neutral local STDIO launcher. It does not contain a data provider, credentials, or a private execution adapter.
 

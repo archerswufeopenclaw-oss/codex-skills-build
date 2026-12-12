@@ -1,9 +1,11 @@
 ---
 name: valuation-scan-us
-description: Render a US valuation-pressure card from a verified security and canonical indicator artifact supplied by the valuation-scan router or private adapter. Use for the US output path; do not acquire data or resolve identity here.
+description: Deprecated legacy skill. Render a US valuation-pressure card from a verified security and canonical indicator artifact supplied by the valuation-scan router or private adapter. Use for the US output path; do not acquire data or resolve identity here.
 ---
 
 # US Valuation Scan: Public Contract
+
+> **Deprecated · 2026-12-12.** This legacy copy is retained for existing installations. Development has moved to [valuation-scan-runtime](https://github.com/archerswufeopenclaw-oss/valuation-scan-runtime) (private, access required).
 
 ## Purpose
 

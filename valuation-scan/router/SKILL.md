@@ -1,9 +1,11 @@
 ---
 name: valuation-scan-public-router
-description: Route valuation-scan, 估值扫描, or quick valuation-card requests by verifying the security and selecting its US, A-share, or A/H execution path. Requires a configured private adapter.
+description: Deprecated legacy skill. Route valuation-scan, 估值扫描, or quick valuation-card requests by verifying the security and selecting its US, A-share, or A/H execution path. Requires a configured private adapter.
 ---
 
 # Valuation Scan Router: Public Contract
+
+> **Deprecated · 2026-12-12.** This legacy copy is retained for existing installations. Development has moved to [valuation-scan-runtime](https://github.com/archerswufeopenclaw-oss/valuation-scan-runtime) (private, access required).
 
 ## Purpose
 
