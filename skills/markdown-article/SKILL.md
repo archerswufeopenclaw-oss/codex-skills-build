@@ -27,16 +27,19 @@ The main agent may choose each L1 or L2 subagent's model and thinking or reasoni
 
 `/explain` inside a directive requests an explanation for the author, separate from the article's formal prose. It controls the output location, not the verification level: it may accompany `/review` or `/roundtable`.
 
-Remove the completed directive and put a short explanation beside the relevant passage using this exact first line and a single contiguous blockquote:
+Remove the completed directive and place one contiguous blockquote beside the relevant passage. Keep the exact first line below. Start the first paragraph beneath it with `原提示词` and a full-width space. Leave one quoted blank line before the short answer.
 
 ```markdown
 > <span class="author-note">🔴 作者说明（供作者阅读，可整段删除）</span>
 >
-> Explain the purpose, evidence, or tradeoff here.
+> 原提示词　`/explain 这两段是不是重复了？删掉第二段会丢掉什么？`
+>
+> 两段都提到销量下降。只有第二段列了各地区的销量，能看出降幅主要来自华东。建议保留这组数据，删去重复的总量描述。
 ```
 
-- Keep the explanation in short paragraphs. Preserve the first-line text and `author-note` class; they identify this block for source highlighting, preview styling, and DOCX conversion. Prefix every physical line with `>`, including blank lines between paragraphs; end the note with a blank line without `>`. Keep ordinary quotations unchanged.
-- Do not add Markdown bold inside the note. On later passes, retain the note until the author asks to revise, remove, or integrate it; do not treat it as a new instruction or silently merge it into formal prose.
+- Copy everything between the outer `**` markers verbatim as inline code, including `/explain` and any `/review` or `/roundtable` in their original positions. Use longer backtick delimiters if the prompt contains backticks.
+- Preserve the first-line text and `author-note` class for source highlighting, preview styling, and DOCX conversion. Prefix every physical line with `>`, including blank lines between paragraphs. End the note with a blank line without `>`. Keep ordinary quotations unchanged.
+- Do not add Markdown bold inside the note. On later passes, treat the saved prompt as history. Do not rerun it or its review commands. Retain the note until the author asks to revise, remove, or integrate it.
 - The red dot and removable-note label work without editor customization. For VS Code, the optional [source highlighting and preview setup](references/vscode-preview.md) distinguishes Highlight extension decorations in the source editor from CSS red text in the built-in preview. Recommend the relevant option; do not promise that preview CSS colors the source editor or works in Codex. DOCX keeps the same marker and uses red 11 pt text without background shading.
 
 ## Document status and dates
